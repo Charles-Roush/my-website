@@ -1,0 +1,147 @@
+:root {
+    --text: #202842;
+    --button: #4265e3;
+    --inactive-border: #90a7fe;
+    --slider: #3457dc;
+    --bullet: #a8afc4;
+}
+body {
+    margin: 0;
+    color: var(--text);
+    font-family: 'DM Sans';
+    
+}
+/* 
+div{
+    border: solid black;
+}
+section {
+    border: solid black;
+} */
+main {
+    background-image: url("imgs/PlanPage_bg_image.jpeg");
+    background-size: cover;
+    height: 100vh;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5em
+}
+
+.info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    max-width: 50%;
+
+}
+
+.billing-options-box {
+    display: flex;
+    align-items: center;
+    gap: 0.75em;
+}
+
+.toggle {
+    background-color: var(--slider);
+    width: 3em;
+    height: 1.6em;
+    padding: 0.2em;
+    box-sizing: border-box;
+    border-radius: 999px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    cursor: pointer;
+}
+.toggle div {
+    background-color: white;
+    height: 100%;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.4);
+}
+.plans-container {
+    display: flex;
+    justify-content: space-between;
+    flex-flow: row wrap;
+    gap: 1em;
+}
+.plan-card {
+    display: flex;
+    backdrop-filter: blur(5px);
+    border-radius: 1em;
+    flex-direction: column;
+    padding: 2em;
+    min-width: 15em;
+    box-shadow: 0px 8px 20px 0px rgba(0, 0, 0, 0.631);
+}
+
+.plan-card .title-box{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+.title-box .title {
+    font-weight: 500;
+}
+.title-box .price {
+    font-size: x-large;
+    font-weight: 700;
+
+}
+.perks-box {
+    font-weight: 250;
+}
+
+.perks-box ul {
+    padding: 0.5em;
+}
+.plan-card .create-account-button {
+    align-self: center;
+    text-decoration: none;
+    color: var(--inactive-border);
+    padding: 0.7em;
+    margin-top: auto;
+    border-radius: 0.75em;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.4);
+}
+.create-account-button.active {
+    background-color: var(--button);
+    color: white;
+
+}
+
+.terms p {
+    font-weight: 250;
+}
+
+.drop-down-box {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+
+}
+
+.drop-down-box p {
+    font-weight: 150;
+    margin: 0.25em;
+    font-size: 14px;
+}
+.drop-down-box .drop-menu p {
+    font-weight: 250;
+    font-size:medium;
+}
+.drop-down-box .drop-menu {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.drop-down-box .fa-angle-down {
+    margin-left: auto;
+}

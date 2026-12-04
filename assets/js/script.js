@@ -1,18 +1,20 @@
-const height = 3
-const blank_char = ' '
-const full_char = '#'
+function fahrenheitToCelsius(f) {
+    return (f-32)*(5/9)
+}
+const t1 = fahrenheitToCelsius(212)
+const t2 = fahrenheitToCelsius(68)
 
+console.log(`212 in c = ${t1}\n68 in c = ${t2}`)
 
-w=2*height-1
-for (let i = 0; i < height; i++) {
-    full_len = 2*i + 1
-    blank_len = (w-full_len)/2
-    console.log(blank_len)
-    console.log(blank_char * blank_len + full_char * full_len)
+const milesToKilometers = (m) => (m * 1.609)
+
+const d1 = milesToKilometers(5)
+const d2 = milesToKilometers(26.2)
+console.log(`5m to km is ${d1}\n26.2 is ${d2}`)
+
+function calculateTotalCost(price, taxRate, shippingFee) {
+    return price*(1+taxRate)+shippingFee
 }
 
-// bill_amount = Number(prompt("bill amount:\n"))
-// tip_percentage = Number(prompt("tip percentage:\n"))
-// tip_amount = bill_amount * tip_percentage * 0.01
-// total_cost = bill_amount + tip_amount
-// console.log(`You tipped: $${tip_amount}\n Your total came to: $${total_cost}`)
+const totalCost = calculateTotalCost(50, 0.06, 8)
+console.log(`total cost = $${totalCost}`)

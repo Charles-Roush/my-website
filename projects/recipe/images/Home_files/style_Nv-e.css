@@ -1,0 +1,156 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+
+:root {
+  --color-a: #2274A5;
+  --color-b: #816C61;
+  --color-c: #e9f1f7;
+
+  --bg: #e7dfc6;
+  --text: #131b23;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg);
+  font-family: "DM Sans", sans-serif;
+  color: var(--text);
+}
+
+header {
+  background-color: var(--color-c);
+  padding-top: 30px;
+  padding-bottom: 30px;
+  border-radius: 50px 0px;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+header img {
+  justify-self: flex-start;
+  margin: 1rem 2rem 1rem 2rem
+}
+footer {
+  display: flex;
+  justify-content: space-between;
+}
+footer div {
+  display: flex;
+  flex-flow: column wrap;
+  align-items: center;
+}
+footer nav {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+div p {
+  margin: 1rem;
+}
+nav a {
+    background-color: var(--color-a);
+    border-radius: 50px;
+    padding: 6px;
+    text-decoration: none;
+    color: inherit;
+    display: inline-block;
+    transition: all 0.2s;
+    transition-timing-function: ease-in-out;
+    margin: 1rem 0.5rem 1rem 0.5rem
+}
+
+footer nav a {
+  font-size: 2rem;
+}
+nav a:hover {
+  background-color: var(--text);
+  color: var(--color-c);
+  transform: scale(1.1);
+}
+.activeLink {
+  background-color: var(--color-b);
+}
+.box-outer {
+
+  background-color: red;
+  margin: 2rem;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  
+}
+.box-one {
+  align-self: stretch;
+}
+.box-one .box-inner {
+  background-color: #2274A5;
+  height: 8rem;
+  width: 16rem;
+  margin: 2rem;
+  display: flex;
+  flex-direction: row;
+  
+}
+.box-one .box-inner .box-innermost {
+  flex: 1;
+  background-color: blue;
+  margin: 0.4rem;
+
+}
+
+main {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+
+.box-two {
+  display: flex;
+  width: 60%;
+  background-color: coral;
+  justify-content: space-around;
+
+}
+.box-two .box-inner {
+  display: flex;
+  background-color: green;
+  margin: 1rem;
+  flex-direction: column;
+  height: 20rem;
+}
+
+.box-two .box-inner .box-innermost {
+  background-color: gold;
+  flex: 1;
+  margin: 1em;
+  width: 4rem;
+
+  
+}
+.box-three {
+  align-self: stretch;
+  background-color: saddlebrown;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.box-three .box-a {
+  height: 6rem;
+  width: 4rem;
+  margin: 1rem;
+  background-color: blueviolet;
+}
+.box-three .box-b {
+  display: flex;
+  flex-direction: column;
+  width: 4rem;
+  margin: 1rem;
+  height: 10rem;
+  background-color: mediumaquamarine;
+}
+.box-three .box-b .box-innermost {
+  flex: 1;
+  margin: 0.5rem;
+  background-color: gray;
+}
