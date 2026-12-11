@@ -1,20 +1,25 @@
-function fahrenheitToCelsius(f) {
-    return (f-32)*(5/9)
+const myPlaylist = ["We will rock you", "Old town road", "All I want for Christmas is you", "Jingle bell rock"]
+
+for (let i = 0; i < myPlaylist.length; i++) {
+    const song = myPlaylist[i]
+    console.log(`Song = ${song}\n`)
 }
-const t1 = fahrenheitToCelsius(212)
-const t2 = fahrenheitToCelsius(68)
+console.log(`\nnumber of songs = ${myPlaylist.length}`)
 
-console.log(`212 in c = ${t1}\n68 in c = ${t2}`)
-
-const milesToKilometers = (m) => (m * 1.609)
-
-const d1 = milesToKilometers(5)
-const d2 = milesToKilometers(26.2)
-console.log(`5m to km is ${d1}\n26.2 is ${d2}`)
-
-function calculateTotalCost(price, taxRate, shippingFee) {
-    return price*(1+taxRate)+shippingFee
+const logSong = (playlist, index) => {
+    console.log(`index ${index} = ${playlist[index]}`)
 }
 
-const totalCost = calculateTotalCost(50, 0.06, 8)
-console.log(`total cost = $${totalCost}`)
+logSong(myPlaylist, 0)
+logSong(myPlaylist, 2)
+logSong(myPlaylist, myPlaylist.length - 1)
+
+myPlaylist.push('Seven nation army')
+myPlaylist.unshift('Sicko Mode')
+console.log(`songs = ${myPlaylist}\n\nlength = ${myPlaylist.length}`)
+
+const removedSong = myPlaylist.pop()  
+console.log(`removed: ${removedSong}`)
+
+myPlaylist[1] = 'Friday'             
+console.log(myPlaylist)

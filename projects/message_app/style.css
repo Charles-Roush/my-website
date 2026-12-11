@@ -1,0 +1,91 @@
+:root {
+    --backround: #F8C0C8;
+    --highlight: #FF5376;
+    --medium: #F0386B;
+    --dark: #6B2D5C;
+    --text: #210E1C;
+    --off-color: #E2C290;
+}
+
+body {
+    font-family: 'DM Sans';
+    margin: 0;
+    background-color: var(--backround);
+    color: var(--text);
+    display: flex;
+    flex-direction: column;
+}
+
+.top-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-left:  2em;
+    padding-right: 2em;
+    font-size: larger;
+}
+.top-bar .fa-magnifying-glass {
+    font-size: xx-large;
+}
+
+
+.message-container {
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+}
+.message-container .message-box {
+    display: flex;
+    gap: 1em;
+    align-items: center;
+}
+.message-box .profile-pic {
+    width: 4em;
+    height: 4em;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.message-box .info-box p {
+    margin: 0.5em;
+}
+
+.message-box .info-box .name {
+    font-weight: bolder;
+    font-size: large;
+}
+
+.message-box .info-box .message {
+    color: var(--dark);
+}
+.bottom-bar {
+    align-self: center;
+    position: fixed;
+    font-size: 3rem;
+    bottom: 0em;
+    display: flex;
+    align-items: center;
+    gap: 0.5em;
+    margin: 0.2em;
+}
+.bottom-bar div {
+    padding: 0.1em;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.4);
+    border-radius: 30%;
+}
+.bottom-bar .active {
+    background-color: var(--highlight);   
+}
+.edit-sect {
+    font-size: 3rem;
+    position: fixed;
+    right:0;
+    bottom:5em;
+}
+.edit-sect div {
+    background-color: var(--highlight);
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.4);
+    border-radius: 30%;
+    margin: 0.5em;
+}
