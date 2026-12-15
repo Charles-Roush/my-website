@@ -1,0 +1,12 @@
+nav a {
+    border-radius: 0.2em;
+    background-color: thistle;
+    padding: 1em;
+    text-decoration: none;
+    color: black;
+}
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap:1em
+}

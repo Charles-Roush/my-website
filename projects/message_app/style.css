@@ -34,6 +34,16 @@ body {
     flex-direction: column;
     gap: 1em;
 }
+
+.unread-marker {
+    border-radius: 50%;
+    padding: 0.3em;
+    background-color: var(--highlight);
+    margin: 1em;
+    margin-left: auto;
+    margin-bottom: auto;
+    
+}
 .message-container .message-box {
     display: flex;
     gap: 1em;
@@ -78,7 +88,7 @@ body {
     background-color: var(--highlight);   
 }
 .edit-sect {
-    font-size: 3rem;
+    font-size: 2.3rem;
     position: fixed;
     right:0;
     bottom:5em;
@@ -87,5 +97,6 @@ body {
     background-color: var(--highlight);
     box-shadow: 0 1px 3px rgba(0, 0, 0, 0.4);
     border-radius: 30%;
+    padding: 0.4rem;
     margin: 0.5em;
 }
